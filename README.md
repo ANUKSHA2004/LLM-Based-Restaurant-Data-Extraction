@@ -33,9 +33,6 @@ This project develops an automated workflow that converts restaurant description
 - Process multiple restaurant descriptions using batch iteration.
 - Generate reusable datasets for downstream AI applications.
 
-## 🏗️ System Architecture
-
-![System Architecture](assets/system_architecture.png)
 
 ### Architecture Components
 
